@@ -31,5 +31,3 @@ The main objective of this project is to develop a digital ticket booking system
 ## Conclusion
 The Amusement Park Ticketing System provides a convenient solution for managing amusement park ticket bookings and improving the overall visitor experience.
 
-## Author
-Aspiring Full Stack Developer
